@@ -18,7 +18,7 @@ python src/train.py
 streamlit run app_v2.py
 
 Dataset (not included, too large): https://www.kaggle.com/datasets/shashwatwork/dataco-smart-supply-chain-for-big-data-analysis
-Put DataCoSupplyChainDataset.csv in the project folder.
+
 
 ## Limitations
 - DataCo is general shipment data, used as a proxy for sea freight; port mapping is approximate.
