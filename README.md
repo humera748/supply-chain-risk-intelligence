@@ -1,5 +1,7 @@
 # Explainable Supply Chain Risk Intelligence and Adaptive Route Ranking
 
+🔗 **Live Demo:** https://supply-chain-risk-intelligence-aaix3x82ey67hac5gmn4kh.streamlit.app/
+
 B.Tech mini project. Predicts delay risk for international shipments at booking time,
 explains the reasons, and ranks safer service options. Focus: long-haul sea freight
 (DataCo is used as a proxy dataset).
